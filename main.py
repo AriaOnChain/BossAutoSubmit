@@ -32,9 +32,9 @@ _STATE_BACKED_UP = False
 def parse_args():
     parser = argparse.ArgumentParser(description="Boss 直聘职位搜索与简历投递助手")
     parser.add_argument("--keyword", required=True, help="搜索关键词，例如：AI 数据开发")
-    parser.add_argument("--city-code", default="101280100", help="Boss 城市代码，默认广州")
+    parser.add_argument("--city-code", default="101280600", help="Boss 城市代码，默认广州")
     parser.add_argument("--max-jobs", type=int, default=50, help="目标成功投递数，默认 10")
-    parser.add_argument("--salary-min", default=13, type=float, help="最低薪资，单位 K，默认 15")
+    parser.add_argument("--salary-min", default=17, type=float, help="最低薪资，单位 K，默认 15")
     parser.add_argument("--salary-max", default=25, type=float, help="最高薪资，单位 K，默认 29")
     parser.add_argument(
         "--exclude-keywords",
